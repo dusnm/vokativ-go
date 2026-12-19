@@ -1,0 +1,7 @@
+# Reports (task test:cover)
+reports/
+
+# Test binaries and profiles (go test -c, -cpuprofile, -coverprofile)
+*.test
+*.prof
+*.out
