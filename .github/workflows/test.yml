@@ -32,7 +32,7 @@ jobs:
         with:
           go-version-file: go.mod
 
-      - uses: go-task/setup-task@v1
+      - uses: go-task/setup-task@v2
 
       - name: Run tests (task test:race)
         run: task test:race
