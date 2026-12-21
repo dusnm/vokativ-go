@@ -1,5 +1,9 @@
 # vokativ-go
 
+[![Go Reference](https://pkg.go.dev/badge/github.com/dusnm/vokativ-go.svg)](https://pkg.go.dev/github.com/dusnm/vokativ-go)
+[![License](https://img.shields.io/github/license/dusnm/vokativ-go)](COPYING.LESSER)
+[![Release](https://img.shields.io/github/v/release/dusnm/vokativ-go)](https://github.com/dusnm/vokativ-go/releases/latest)
+
 Declines Serbian personal names into the vocative case. Should also work for
 Croatian, Bosnian and Montenegrin names.
 
