@@ -42,9 +42,11 @@ with a small dictionary of exceptions.
 
 ### Fixes
 
-- **Cyrillic digraphs.** vokativ-js split Љ, Њ and Џ into two letters when
+- ~~**Cyrillic digraphs.** vokativ-js split Љ, Њ and Џ into two letters when
   returning Cyrillic (`Љубица` → `Лјубице`, `Немања` → `Неманја`). They now come
-  back intact: `Љубице`, `Немања`.
+  back intact: `Љубице`, `Немања`.~~ Fixed upstream in
+  [vuk/vokativ-js#14](https://github.com/vuk/vokativ-js/pull/14), released in
+  vokativ-js 3.4.2.
 - **Surrounding whitespace.** Input is trimmed before its script is detected, so
   `" Вук "` returns `Вуче` instead of switching to Latin `Vuče`.
 - **Empty input** returns `""` instead of `"Е"`.
